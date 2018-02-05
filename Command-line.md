@@ -5,8 +5,8 @@ Slic3r  -> Print Settings -> Output options
 * Enable Verbose G-Code (!)
 * Put full filename to Slic3rPostProcessing.exe in Post-Processing Scripts. Current filename: "...\Slic3rPostProcessing.exe"
 
-Standalone usage: Slic3rPostProcessing.exe [OPTIONS]
-Options:
+Standalone usage: Slic3rPostProcessing.exe [OPTIONS]:
+
 * `-i`, `--input=INPUTFILE`
 * `-o`, `--output=OUTPUTFILE`    The OUTPUTFILE filename. Optional. INPUTFILE will get overwritten if OUTPUTFILE is not specified.
 * `-r`, `--repprog=PROG`         Report progress ever PROG percentage. Default 5.
